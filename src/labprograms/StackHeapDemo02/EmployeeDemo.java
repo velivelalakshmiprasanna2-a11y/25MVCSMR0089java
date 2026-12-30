@@ -20,9 +20,9 @@ class Employee{
 }
 public class EmployeeDemo {
     public static void main(String[] args) {
-        Employee e1=new Employee(1,"Sai",30000);
-        Employee e2=new Employee(2,"Ravi",40000);
-        Employee e3=new Employee(3,"Kiran",50000);
+        Employee e1=new Employee(1,"Shiva",30000);
+        Employee e2=new Employee(2,"prassu",40000);
+        Employee e3=new Employee(3,"viha",50000);
         e1.display();
         e2.display();
         e3.display();
